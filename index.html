@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSolutions S.A.S. | Soluciones Tecnológicas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 1. Header & Navigation -->
+    <header class="fixed w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-bold text-slate-900 tracking-tight">TechSolutions <span class="text-blue-600">S.A.S. #11</span></span>
+                <span class="text-xs text-gray-500 uppercase tracking-widest hidden md:block">Soluciones tecnológicas seguras y eficientes</span>
+            </div>
+            <nav class="hidden lg:flex space-x-8 font-medium text-sm">
+                <a href="#inicio" class="hover:text-blue-600 transition">Inicio</a>
+                <a href="#nosotros" class="hover:text-blue-600 transition">Nosotros</a>
+                <a href="#servicios" class="hover:text-blue-600 transition">Servicios</a>
+                <a href="#proceso" class="hover:text-blue-600 transition">Atención</a>
+                <a href="#seguridad" class="hover:text-blue-600 transition">Seguridad</a>
+            </nav>
+            <a href="#contacto" class="bg-blue-600 text-white px-6 py-2 rounded-md font-semibold text-sm hover:bg-blue-700 transition shadow-lg shadow-blue-200">
+                Solicitar servicio
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-gradient pt-40 pb-24 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Infraestructura Tecnológica de Clase Mundial</h1>
+            <p class="text-xl text-slate-300 max-w-2xl mx-auto mb-10">
+                Acompañamos el crecimiento de su empresa con servicios TI especializados, garantizando la continuidad y seguridad de su operación.
+            </p>
+        </div>
+    </section>
+
+    <!-- 2. Sección: ¿Quiénes somos? -->
+    <section id="nosotros" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-6">¿Quiénes somos?</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        TechSolutions S.A.S. es una organización líder en consultoría e infraestructura tecnológica. Nuestro enfoque se centra en proporcionar soporte técnico de alta calidad que permita a las empresas enfocarse en su negocio principal mientras nosotros gestionamos su ecosistema digital.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="p-4 border-l-4 border-blue-600 bg-gray-50">
+                            <h4 class="font-bold mb-1">Calidad</h4>
+                            <p class="text-xs text-gray-500 text-pretty">Excelencia técnica garantizada.</p>
+                        </div>
+                        <div class="p-4 border-l-4 border-blue-600 bg-gray-50">
+                            <h4 class="font-bold mb-1">Seguridad</h4>
+                            <p class="text-xs text-gray-500">Protección total de activos.</p>
+                        </div>
+                        <div class="p-4 border-l-4 border-blue-600 bg-gray-50">
+                            <h4 class="font-bold mb-1">Satisfacción</h4>
+                            <p class="text-xs text-gray-500">Foco en el cliente corporativo.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                        <img 
+                            src="https://img.freepik.com/foto-gratis/equipo-gerentes-plantas-paneles-solares-e-ingenieros-discutiendo_482257-119631.jpg?semt=ais_hybrid&w=740&q=80" 
+                            alt="Equipo de ingeniería discutiendo proyectos de infraestructura" 
+                            class="w-full h-auto object-cover"
+                        >
+                        <div class="absolute inset-0 bg-blue-600/10 mix-blend-multiply"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Sección: Portafolio de servicios -->
+    <section id="servicios" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Portafolio de Servicios</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Servicio 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Soporte Técnico y Mesa de Ayuda</h3>
+                    <p class="text-gray-600 text-sm">Asistencia técnica multicanal para la resolución de incidentes de software y hardware bajo niveles de servicio (SLA) definidos.</p>
+                </div>
+                <!-- Servicio 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Mantenimiento de Equipos</h3>
+                    <p class="text-gray-600 text-sm">Ejecución de rutinas preventivas y correctivas para asegurar el rendimiento óptimo de los activos de cómputo corporativos.</p>
+                </div>
+                <!-- Servicio 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Instalación y Redes</h3>
+                    <p class="text-gray-600 text-sm">Diseño, implementación y cableado estructurado para redes LAN/WLAN, garantizando conectividad de alta velocidad.</p>
+                </div>
+                <!-- Servicio 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Gestión de Software</h3>
+                    <p class="text-gray-600 text-sm">Actualización periódica, gestión de licenciamiento y despliegue automatizado de herramientas corporativas.</p>
+                </div>
+                <!-- Servicio 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Consultoría Cloud</h3>
+                    <p class="text-gray-600 text-sm">Estrategias de migración a la nube (AWS, Azure, GCP) para mejorar la escalabilidad y disponibilidad de sus servicios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Sección: Proceso de atención al cliente -->
+    <section id="proceso" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-slate-900">Flujo de Atención al Cliente</h2>
+            <div class="relative">
+                <!-- Línea central para escritorio -->
+                <div class="hidden lg:block absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-blue-100"></div>
+                
+                <div class="space-y-12">
+                    <!-- Paso 1 -->
+                    <div class="flex flex-col lg:flex-row items-center">
+                        <div class="lg:w-1/2 lg:pr-12 text-center lg:text-right">
+                            <h4 class="font-bold text-xl mb-2 text-blue-600">01. Recepción</h4>
+                            <p class="text-gray-600">Ingreso de la solicitud mediante canales oficiales (teléfono, correo o portal).</p>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-600 rounded-full border-4 border-white shadow-md z-10 my-4 lg:my-0"></div>
+                        <div class="lg:w-1/2 lg:pl-12"></div>
+                    </div>
+                    <!-- Paso 2 -->
+                    <div class="flex flex-col lg:flex-row-reverse items-center">
+                        <div class="lg:w-1/2 lg:pl-12 text-center lg:text-left">
+                            <h4 class="font-bold text-xl mb-2 text-blue-600">02. Registro y Priorización</h4>
+                            <p class="text-gray-600">Categorización según impacto y urgencia operativa.</p>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-600 rounded-full border-4 border-white shadow-md z-10 my-4 lg:my-0"></div>
+                        <div class="lg:w-1/2 lg:pr-12"></div>
+                    </div>
+                    <!-- Paso 3 -->
+                    <div class="flex flex-col lg:flex-row items-center">
+                        <div class="lg:w-1/2 lg:pr-12 text-center lg:text-right">
+                            <h4 class="font-bold text-xl mb-2 text-blue-600">03. Asignación</h4>
+                            <p class="text-gray-600">Delegación al técnico especializado en la categoría correspondiente.</p>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-600 rounded-full border-4 border-white shadow-md z-10 my-4 lg:my-0"></div>
+                        <div class="lg:w-1/2 lg:pl-12"></div>
+                    </div>
+                    <!-- Paso 4 -->
+                    <div class="flex flex-col lg:flex-row-reverse items-center">
+                        <div class="lg:w-1/2 lg:pl-12 text-center lg:text-left">
+                            <h4 class="font-bold text-xl mb-2 text-blue-600">04. Ejecución</h4>
+                            <p class="text-gray-600">Desarrollo de la actividad técnica y resolución del requerimiento.</p>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-600 rounded-full border-4 border-white shadow-md z-10 my-4 lg:my-0"></div>
+                        <div class="lg:w-1/2 lg:pr-12"></div>
+                    </div>
+                    <!-- Paso 5 -->
+                    <div class="flex flex-col lg:flex-row items-center">
+                        <div class="lg:w-1/2 lg:pr-12 text-center lg:text-right">
+                            <h4 class="font-bold text-xl mb-2 text-blue-600">05. Validación y Cierre</h4>
+                            <p class="text-gray-600">Confirmación de éxito con el usuario y cierre administrativo del ticket.</p>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-600 rounded-full border-4 border-white shadow-md z-10 my-4 lg:my-0"></div>
+                        <div class="lg:w-1/2 lg:pl-12"></div>
+                    </div>
+                    <!-- Paso 6 -->
+                    <div class="flex flex-col lg:flex-row-reverse items-center">
+                        <div class="lg:w-1/2 lg:pl-12 text-center lg:text-left">
+                            <h4 class="font-bold text-xl mb-2 text-blue-600">06. Encuesta de Satisfacción</h4>
+                            <p class="text-gray-600">Medición de la calidad mediante herramientas CSAT.</p>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-600 rounded-full border-4 border-white shadow-md z-10 my-4 lg:my-0"></div>
+                        <div class="lg:w-1/2 lg:pr-12"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Sección: Seguridad de la información -->
+    <section id="seguridad" class="py-20 bg-slate-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-8">Compromiso con la Seguridad de la Información</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                    <div class="p-6 border border-slate-700 rounded-lg">
+                        <h4 class="font-bold mb-3 text-blue-400">Norma ISO 27001</h4>
+                        <p class="text-sm text-slate-400">Operamos bajo estándares internacionales para el Sistema de Gestión de Seguridad de la Información (SGSI).</p>
+                    </div>
+                    <div class="p-6 border border-slate-700 rounded-lg">
+                        <h4 class="font-bold mb-3 text-blue-400">Protección de Datos</h4>
+                        <p class="text-sm text-slate-400">Cumplimiento total de la Ley 1581 de 2012 y el tratamiento ético de datos personales.</p>
+                    </div>
+                    <div class="p-6 border border-slate-700 rounded-lg">
+                        <h4 class="font-bold mb-3 text-blue-400">Confidencialidad</h4>
+                        <p class="text-sm text-slate-400">Garantizamos la integridad, disponibilidad y secreto profesional de sus activos digitales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Sección: Evaluación del servicio -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-12 bg-blue-600 text-white">
+                    <h2 class="text-3xl font-bold mb-6">Calidad y Mejora Continua</h2>
+                    <p class="mb-8">No solo resolvemos problemas, optimizamos procesos. Nuestra gestión se basa en datos y retroalimentación constante.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            Encuestas de satisfacción (CSAT) automáticas.
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            Indicadores Clave de Desempeño (KPIs) de resolución.
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            Plan de mejora continua trimestral.
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 p-12 flex flex-col justify-center">
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-sm font-bold">Tasa de Resolución (KPI)</span>
+                                <span class="text-sm font-bold">98%</span>
+                            </div>
+                            <div class="w-full bg-gray-100 h-2 rounded-full">
+                                <div class="bg-blue-600 h-2 rounded-full" style="width: 98%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-sm font-bold">Satisfacción del Cliente (CSAT)</span>
+                                <span class="text-sm font-bold">4.9/5</span>
+                            </div>
+                            <div class="w-full bg-gray-100 h-2 rounded-full">
+                                <div class="bg-blue-600 h-2 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Sección: Contacto -->
+    <section id="contacto" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 text-slate-900">Contáctenos</h2>
+                    <p class="text-gray-600 mb-8">Estamos listos para atender sus requerimientos tecnológicos. Complete el formulario y un asesor corporativo se pondrá en contacto en menos de 2 horas.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center p-4 bg-gray-50 rounded-lg">
+                            <svg class="w-6 h-6 text-blue-600 mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <span class="font-medium">aliriogm47@gmail.com</span>
+                        </div>
+                        <div class="flex items-center p-4 bg-gray-50 rounded-lg">
+                            <svg class="w-6 h-6 text-blue-600 mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <span class="font-medium">+57 3112372964</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+                    <form id="serviceForm" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Empresa</label>
+                            <input type="text" class="w-full px-4 py-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Nombre de su organización" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Nombre de contacto</label>
+                            <input type="text" class="w-full px-4 py-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Su nombre completo" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Servicio Requerido</label>
+                            <select class="w-full px-4 py-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-600">
+                                <option>Soporte Técnico / Mesa de Ayuda</option>
+                                <option>Mantenimiento de Equipos</option>
+                                <option>Infraestructura de Redes</option>
+                                <option>Gestión de Software</option>
+                                <option>Migración Cloud</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Mensaje / Detalle</label>
+                            <textarea class="w-full px-4 py-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-600 h-32" placeholder="Describa brevemente su necesidad"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 rounded-md hover:bg-blue-700 transition">Enviar Solicitud</button>
+                    </form>
+                    <div id="successMessage" class="hidden mt-4 p-4 bg-green-100 text-green-700 rounded-md text-center">
+                        ¡Gracias! Su solicitud ha sido enviada exitosamente.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-500 py-12 border-t border-slate-900">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-sm mb-2">TechSolutions S.A.S. - NIT: 900.000.000-1</p>
+            <p class="text-xs">© 2025 Todos los derechos reservados. Portafolio Académico SENA.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('serviceForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('successMessage').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
